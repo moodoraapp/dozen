@@ -1,20 +1,59 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dozen: weekly dinners for your grocery budget</title>
-  <meta name="description" content="Dozen plans a week of dinners for your household and budget, then builds a grocery list priced by the pack at your store. For iPhone.">
-  <meta property="og:title" content="Dozen: weekly dinners for your grocery budget">
-  <meta property="og:description" content="A week of dinners and one grocery list priced by the pack, so dinners share what you buy and less goes to waste.">
-  <meta property="og:image" content="https://moodoraapp.github.io/dozen/img/icon-512.png">
+  <title>Dozen: Weekly Meal Planner App with a Priced Grocery List</title>
+  <meta name="description" content="Dozen is an iPhone meal planner that fits your grocery budget: a week of dinners and one grocery list priced by the pack at your store. For 1 to 8 people.">
+  <link rel="canonical" href="https://moodoraapp.github.io/dozen/">
+  <link rel="alternate" hreflang="en-US" href="https://moodoraapp.github.io/dozen/">
+  <link rel="alternate" hreflang="en-CA" href="https://moodoraapp.github.io/dozen/canada.html">
+  <link rel="alternate" hreflang="en-AU" href="https://moodoraapp.github.io/dozen/australia.html">
+  <link rel="alternate" hreflang="en-NZ" href="https://moodoraapp.github.io/dozen/new-zealand.html">
+  <link rel="alternate" hreflang="x-default" href="https://moodoraapp.github.io/dozen/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dozen">
+  <meta property="og:url" content="https://moodoraapp.github.io/dozen/">
+  <meta property="og:title" content="Dozen: Weekly Meal Planner App with a Priced Grocery List">
+  <meta property="og:description" content="A week of dinners and one grocery list priced by the pack, so dinners share what you buy and less goes to waste.">
+  <meta property="og:image" content="https://moodoraapp.github.io/dozen/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozen on an iPhone: this week’s dinners and their estimated grocery total.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="apple-itunes-app" content="app-id=6836937880">
   <meta name="theme-color" content="#fbf8f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="img/icon-180.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Dozen: Meal Planner & Grocery",
+    "alternateName": "Dozen",
+    "description": "Weekly meal planner for iPhone. Plans dinners for your household and budget and builds one grocery list priced by the pack at your store.",
+    "url": "https://moodoraapp.github.io/dozen/",
+    "image": "https://moodoraapp.github.io/dozen/img/icon-512.png",
+    "screenshot": [
+      "https://moodoraapp.github.io/dozen/img/week.jpg",
+      "https://moodoraapp.github.io/dozen/img/list.jpg",
+      "https://moodoraapp.github.io/dozen/img/recipe.jpg",
+      "https://moodoraapp.github.io/dozen/img/cook.jpg"
+    ],
+    "installUrl": "https://apps.apple.com/us/app/dozen-meal-planner-grocery/id6836937880",
+    "operatingSystem": "iOS 16.4 or later",
+    "applicationCategory": "LifestyleApplication",
+    "countriesSupported": "US, CA, AU, NZ",
+    "inLanguage": "en",
+    "offers": [
+      { "@type": "Offer", "name": "Dozen Premium, yearly, with a 14-day free trial", "price": "29.99", "priceCurrency": "USD" },
+      { "@type": "Offer", "name": "Dozen Premium, monthly", "price": "9.99", "priceCurrency": "USD" }
+    ]
+  }
+  </script>
 </head>
 <body class="home">
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -42,6 +81,7 @@
       <nav class="nav" aria-label="Sections">
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
+        <a href="weekly-meal-plan.html">Sample week</a>
         <a href="#pricing">Pricing</a>
         <a href="support.html">Help</a>
       </nav>
@@ -53,8 +93,8 @@
     <section class="hero">
       <div class="wrap">
         <div>
-          <span class="pill"><span class="mark sm" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>Weekly dinner planner for iPhone</span>
-          <h1>A week of dinners that fits <em>your budget.</em></h1>
+          <span class="pill"><span class="mark sm" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>Meal planner app for iPhone</span>
+          <h1>The weekly meal planner that fits <em>your grocery budget.</em></h1>
           <p class="lead">Dozen plans dinners for your household and builds one grocery list priced by the pack at your store. Dinners share the packs you buy, so less goes to waste.</p>
           <div class="cta">
             <a class="soon big" href="https://apps.apple.com/us/app/dozen-meal-planner-grocery/id6836937880?ct=site&amp;mt=8">Get Dozen for iPhone<small>on the App Store</small></a>
@@ -68,8 +108,8 @@
         </div>
 
         <div class="stage">
-          <div class="phone front"><img src="img/week.jpg" width="660" height="1434" alt="Dozen’s This week screen: groceries at Walmart estimated at $64.61, $35.39 under a $100 budget, with Greek pork bowls, smoky paprika chicken, black bean burritos and tuna pasta puttanesca."></div>
-          <div class="phone back"><img src="img/list.jpg" width="660" height="1434" alt="Dozen’s grocery list grouped by aisle, each item with its pack size, price and the dinners that use it."></div>
+          <div class="phone front"><picture><source srcset="img/week.webp" type="image/webp"><img src="img/week.jpg" width="660" height="1434" fetchpriority="high" alt="Dozen’s This week screen: groceries at Walmart estimated at $64.61, $35.39 under a $100 budget, with Greek pork bowls, smoky paprika chicken, black bean burritos and tuna pasta puttanesca."></picture></div>
+          <div class="phone back"><picture><source srcset="img/list.webp" type="image/webp"><img src="img/list.jpg" width="660" height="1434" alt="Dozen’s grocery list grouped by aisle, each item with its pack size, price and the dinners that use it."></picture></div>
           <div class="float budget" aria-hidden="true">
             <div class="float-label">This week’s groceries (est.)</div>
             <div class="float-big">$64.61</div>
@@ -87,9 +127,9 @@
     <div class="facts">
       <div class="wrap">
         <ul>
-          <li><strong>300</strong>dinners written for Dozen</li>
-          <li><strong>15</strong>grocery chains to pick from</li>
-          <li><strong>1 minute</strong>to plan your first week</li>
+          <li><strong>480+</strong>dinners written for Dozen</li>
+          <li><strong>15</strong>U.S. grocery chains to pick from</li>
+          <li><strong>1 to 8</strong>people, 3 to 7 dinners a week</li>
           <li><strong>USDA</strong>nutrition per serving</li>
         </ul>
       </div>
@@ -98,15 +138,15 @@
     <section class="section" id="how">
       <div class="wrap">
         <div class="center">
-          <p class="kicker">How it works</p>
-          <h2>Plan the week in about a minute</h2>
-          <p class="sub">Answer a few questions once, then plan a new week whenever you’re ready.</p>
+          <p class="kicker">Three steps</p>
+          <h2>How Dozen plans your week</h2>
+          <p class="sub">Answer a few questions once. When the week ends, your next one is ready.</p>
         </div>
         <ol class="steps">
           <li>
             <span class="num">1</span>
             <h3>Tell Dozen about your week</h3>
-            <p>How many people you cook for, how many dinners you need, your weekly budget, your ZIP code and your store.</p>
+            <p>How many people you cook for, how many dinners you need, how you eat, your weekly budget, your ZIP code and your store.</p>
           </li>
           <li>
             <span class="num">2</span>
@@ -125,7 +165,7 @@
     <section class="section band" id="packs">
       <div class="wrap split">
         <div class="split-media">
-          <div class="phone"><img src="img/recipe.jpg" width="660" height="1434" loading="lazy" alt="A Dozen recipe for smoky paprika chicken with potatoes and green beans: 45 minutes, 4 servings, $2.20 a serving, with a note that it shares the garlic with Sunday and Wednesday."></div>
+          <div class="phone"><picture><source srcset="img/recipe.webp" type="image/webp"><img src="img/recipe.jpg" width="660" height="1434" loading="lazy" alt="A Dozen recipe for smoky paprika chicken with potatoes and green beans: 45 minutes, 4 servings, $2.20 a serving, with a note that it shares the garlic with Sunday and Wednesday."></picture></div>
         </div>
         <div>
           <p class="kicker">Priced by the pack</p>
@@ -137,6 +177,72 @@
             <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Whatever is left goes into next week’s plan first</li>
             <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Prices are adjusted for your region and your store</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cost">
+      <div class="wrap">
+        <div class="center">
+          <p class="kicker">Sample weeks</p>
+          <h2>What a week of dinners costs</h2>
+          <p class="sub">Three weeks Dozen planned at estimated Walmart prices (U.S. average), with only salt, pepper, oil, sugar and flour at home to start.</p>
+        </div>
+        <div class="weeks">
+          <div class="week">
+            <h3>One person</h3>
+            <p class="price">$38.85 <span>est. for 5 dinners</span></p>
+            <ul class="dishes">
+              <li><img src="img/dishes/herb-pork-tenderloin.webp" width="240" height="240" loading="lazy" alt=""><span>Herb-Roasted Pork Tenderloin with Sweet Potatoes<small>45 min</small></span></li>
+              <li><img src="img/dishes/chicken-noodle-soup.webp" width="240" height="240" loading="lazy" alt=""><span>Quick Chicken Noodle Soup<small>40 min</small></span></li>
+              <li><img src="img/dishes/turkey-cabbage-soup.webp" width="240" height="240" loading="lazy" alt=""><span>Turkey and Cabbage Soup<small>40 min</small></span></li>
+              <li><img src="img/dishes/one-pot-chicken-rice.webp" width="240" height="240" loading="lazy" alt=""><span>One-Pot Chicken and Rice with Peas<small>40 min</small></span></li>
+              <li><img src="img/dishes/filipino-turkey-giniling.webp" width="240" height="240" loading="lazy" alt=""><span>Filipino Turkey Giniling with Potatoes<small>30 min</small></span></li>
+            </ul>
+          </div>
+          <div class="week">
+            <h3>Two people</h3>
+            <p class="price">$47.63 <span>est. for 5 dinners</span></p>
+            <ul class="dishes">
+              <li><img src="img/dishes/greek-lemon-chicken-potatoes.webp" width="240" height="240" loading="lazy" alt=""><span>Greek Lemon Chicken and Potatoes<small>45 min</small></span></li>
+              <li><img src="img/dishes/sheet-pan-sausage-peppers.webp" width="240" height="240" loading="lazy" alt=""><span>Sheet-Pan Italian Sausage, Peppers and Onions<small>40 min</small></span></li>
+              <li><img src="img/dishes/chicken-pad-thai.webp" width="240" height="240" loading="lazy" alt=""><span>Chicken Pad Thai-Style Noodles<small>35 min</small></span></li>
+              <li><img src="img/dishes/crispy-potatoes-white-beans-kale.webp" width="240" height="240" loading="lazy" alt=""><span>Garlicky Greens and Beans over Crispy Potatoes<small>30 min</small></span></li>
+              <li><img src="img/dishes/veggie-fried-rice.webp" width="240" height="240" loading="lazy" alt=""><span>Veggie Fried Rice with Egg<small>25 min</small></span></li>
+            </ul>
+          </div>
+          <div class="week">
+            <h3>Family of 4</h3>
+            <p class="price">$73.45 <span>est. for 5 dinners</span></p>
+            <ul class="dishes">
+              <li><img src="img/dishes/american-goulash.webp" width="240" height="240" loading="lazy" alt=""><span>American Goulash with Macaroni<small>30 min</small></span></li>
+              <li><img src="img/dishes/chicken-provencal-olives.webp" width="240" height="240" loading="lazy" alt=""><span>Chicken Provençal with Tomatoes and Olives<small>45 min</small></span></li>
+              <li><img src="img/dishes/pork-carnitas-tacos.webp" width="240" height="240" loading="lazy" alt=""><span>Quick Pork Carnitas-Style Tacos<small>35 min</small></span></li>
+              <li><img src="img/dishes/bbq-chicken-thighs-slaw.webp" width="240" height="240" loading="lazy" alt=""><span>Oven BBQ Chicken Thighs with Corn and Slaw<small>45 min</small></span></li>
+              <li><img src="img/dishes/bean-cheese-burritos.webp" width="240" height="240" loading="lazy" alt=""><span>Bean and Cheese Burritos with Salsa Rice<small>30 min</small></span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="center more-line"><a href="weekly-meal-plan.html">See all three weeks with every item and price</a></p>
+      </div>
+    </section>
+
+    <section class="section band" id="recipes">
+      <div class="wrap split flip">
+        <div class="split-media">
+          <div class="phone"><picture><source srcset="img/cook.webp" type="image/webp"><img src="img/cook.jpg" width="660" height="1434" loading="lazy" alt="Dozen’s cooking mode showing step 5 of 5 in large text: check that the chicken reads 165°F, with the oven at 450°F, a button to start a 2-minute timer and a done-when note."></picture></div>
+        </div>
+        <div>
+          <p class="kicker">Recipes you can count on</p>
+          <h2>480+ dinners, checked before they reach you</h2>
+          <p class="sub">Every recipe was written ahead of time and checked against clear rules.</p>
+          <ul class="checks">
+            <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Every ingredient appears in the steps</li>
+            <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Meat, fish and eggs come with safe internal temperatures</li>
+            <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Times are spelled out, with one-tap timers</li>
+            <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Nutrition per serving, estimated from USDA FoodData Central</li>
+          </ul>
+          <p class="note">Spot a problem? Report it in one tap from the recipe.</p>
         </div>
       </div>
     </section>
@@ -182,7 +288,7 @@
           <div class="feature">
             <span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-leaf"/></svg></span>
             <h3>For the way you eat</h3>
-            <p>Vegetarian, vegan, gluten-free, dairy-free, low-carb, high-protein and under-500-calorie dinners.</p>
+            <p>Vegetarian, vegan, gluten-free, dairy-free, low-carb, high-protein and under-500-calorie dinners. Add breakfasts, lunches and snacks if you want them.</p>
           </div>
           <div class="feature">
             <span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-link"/></svg></span>
@@ -198,22 +304,26 @@
       </div>
     </section>
 
-    <section class="section band" id="recipes">
-      <div class="wrap split flip">
-        <div class="split-media">
-          <div class="phone"><img src="img/cook.jpg" width="660" height="1434" loading="lazy" alt="Dozen’s cooking mode showing step 5 of 5 in large text: check that the chicken reads 165°F, with the oven at 450°F, a button to start a 2-minute timer and a done-when note."></div>
+    <section class="section band" id="countries">
+      <div class="wrap">
+        <div class="center">
+          <p class="kicker">Outside the U.S.</p>
+          <h2>Dozen in Canada, Australia and New Zealand</h2>
+          <p class="sub">Local stores, local pack sizes and prices in your own currency.</p>
         </div>
-        <div>
-          <p class="kicker">Recipes you can count on</p>
-          <h2>300 dinners, checked before they reach you</h2>
-          <p class="sub">Every recipe was written ahead of time and checked against clear rules.</p>
-          <ul class="checks">
-            <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Every ingredient appears in the steps</li>
-            <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Meat, fish and eggs come with safe internal temperatures</li>
-            <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Times are spelled out, with one-tap timers</li>
-            <li><svg class="ic-svg" aria-hidden="true"><use href="#i-check"/></svg>Nutrition per serving, estimated from USDA FoodData Central</li>
-          </ul>
-          <p class="note">Spot a problem? Report it in one tap from the recipe.</p>
+        <div class="features">
+          <div class="feature">
+            <h3><a href="canada.html">Meal planner for Canada</a></h3>
+            <p>Walmart, No Frills, Superstore, Loblaws, Sobeys, Metro and nine more chains, priced for your province.</p>
+          </div>
+          <div class="feature">
+            <h3><a href="australia.html">Meal planner for Australia</a></h3>
+            <p>Woolworths, Coles, Aldi, IGA and Costco, with recipes in grams, milliliters and °C.</p>
+          </div>
+          <div class="feature">
+            <h3><a href="new-zealand.html">Meal planner for New Zealand</a></h3>
+            <p>Woolworths, Pak’nSave, New World, FreshChoice and Four Square, in New Zealand dollars.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -266,7 +376,7 @@
             <p>No free trial. Billed every month.</p>
           </div>
         </div>
-        <p class="fine">Prices in U.S. dollars. Payment is charged to your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in Settings › your name › Subscriptions.</p>
+        <p class="fine">Prices in U.S. dollars; see the prices for <a href="canada.html#pricing">Canada</a>, <a href="australia.html#pricing">Australia</a> and <a href="new-zealand.html#pricing">New Zealand</a>. Payment is charged to your Apple Account. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in Settings › your name › Subscriptions.</p>
       </div>
     </section>
 
@@ -278,12 +388,36 @@
         </div>
         <div class="faq">
           <details>
+            <summary>What is Dozen?</summary>
+            <p>Dozen is a weekly meal planner app for iPhone. You tell it how many people you cook for, how many dinners you need, your grocery budget and your store. It plans the dinners and builds one grocery list with pack sizes and estimated prices, so you know the total before you shop.</p>
+          </details>
+          <details>
+            <summary>How much does a week of dinners cost?</summary>
+            <p>It depends on your household and your store. At estimated Walmart prices, our sample weeks of five dinners come to $38.85 for one person, $47.63 for two people and $73.45 for a family of four. That is the checkout total for whole packs, so part of it is still in your kitchen the week after. See <a href="weekly-meal-plan.html">the full lists</a>.</p>
+          </details>
+          <details>
+            <summary>Does it work for one person or a couple?</summary>
+            <p>Yes. Dozen plans for 1 to 8 people and 3 to 7 dinners a week, and scales the recipes to your household. Shared packs help small households most: one pack of chicken can cover two of the week’s dinners.</p>
+          </details>
+          <details>
+            <summary>Is Dozen free?</summary>
+            <p>Not all of it. Downloading it, planning your first week and seeing its total and your first dinner cost nothing. The other dinners, the grocery list and swaps are part of Dozen Premium: $29.99 a year after a 14-day free trial, or $9.99 a month.</p>
+          </details>
+          <details>
             <summary>How are grocery prices estimated?</summary>
             <p>We start from public average prices (U.S. Bureau of Labor Statistics and weekly USDA retail reports) and our own checks of pack sizes, then adjust for your region and store. Prices are estimates and can differ from your store’s shelf price. If one looks off, press and hold the item on your list and tell us what you paid.</p>
           </details>
           <details>
             <summary>Which stores can I pick?</summary>
             <p>Walmart, Aldi, Lidl, H-E-B, Target, Safeway, Meijer, Kroger, Publix, Stop &amp; Shop, Trader Joe’s, Albertsons, Whole Foods, Costco and BJ’s. If yours isn’t listed, pick Other store and Dozen uses average prices for your region. Dozen isn’t affiliated with any of these stores.</p>
+          </details>
+          <details>
+            <summary>Which countries does Dozen work in?</summary>
+            <p>The United States, <a href="canada.html">Canada</a>, <a href="australia.html">Australia</a> and <a href="new-zealand.html">New Zealand</a>. Each has its own stores, pack sizes and prices.</p>
+          </details>
+          <details>
+            <summary>Is there an Android version?</summary>
+            <p>No. Dozen is an iPhone app and needs iOS 16.4 or later.</p>
           </details>
           <details>
             <summary>Do I need an account?</summary>
@@ -305,7 +439,7 @@
     <section class="final">
       <div class="wrap">
         <span class="mark lg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <h2>Plan this week’s dinners in about a minute</h2>
+        <h2>Plan this week’s dinners around your budget</h2>
         <p class="sub">Tell Dozen your budget and your store, and see your week’s total before you subscribe.</p>
         <a class="soon big" href="https://apps.apple.com/us/app/dozen-meal-planner-grocery/id6836937880?ct=site&amp;mt=8">Get Dozen for iPhone<small>on the App Store</small></a>
       </div>
@@ -316,9 +450,13 @@
     <div class="wrap">
       <div>
         <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>Dozen</a>
-        <p>Weekly dinners for your budget, with a grocery list priced by the pack.</p>
+        <p>Weekly meal planner for your grocery budget, with one list priced by the pack.</p>
       </div>
       <nav aria-label="Site">
+        <a href="weekly-meal-plan.html">Sample week with prices</a>
+        <a href="canada.html">Canada</a>
+        <a href="australia.html">Australia</a>
+        <a href="new-zealand.html">New Zealand</a>
         <a href="support.html">Help</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Use</a>
