@@ -1,0 +1,69 @@
+/* Blog sayfaları (tools/site/blog.mjs üretir). Renkler ve ortak parçalar ../style.css'ten; burada yalnız yazıya özgü olanlar. */
+
+.post { max-width: 780px; }
+.post h1 { font-size: clamp(31px, 5vw, 46px); line-height: 1.1; }
+.post h2 { font-size: clamp(25px, 3.4vw, 32px); margin-top: 52px; }
+.post h2 + p { margin-top: 10px; }
+.post section { margin-top: 60px; }
+.post section h2 { margin-top: 0; }
+.post > ul, .post > ol:not(.dinners) { padding-left: 22px; }
+.byline { margin: 0 0 22px; color: var(--muted); font-size: 15px; }
+
+/* Kısa cevap: arayanın sorusu ilk ekranda yanıtlanır */
+.answer {
+  margin: 26px 0;
+  padding: 20px 22px;
+  border-radius: 20px;
+  background: var(--brand-subtle);
+}
+
+.answer p { margin: 0; }
+.answer p + p, .answer ul { margin: 10px 0 0; }
+.answer ul { padding-left: 20px; }
+
+.glist.plain th { padding-right: 0; }
+
+/* Nasıl hazırlandı kutusu */
+.made {
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  color: var(--muted);
+  font-size: 15.5px;
+}
+
+.post .made h2 { margin: 0 0 6px; color: var(--text); font-size: 20px; }
+.made p { margin: 0 0 10px; }
+.made p:last-child { margin: 0; }
+
+/* Yazı listesi */
+.guide .posts { margin: 18px 0 22px; padding: 0; list-style: none; }
+.guide .posts li { margin: 0; border-top: 1px solid var(--line); }
+
+.posts a {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding: 16px 0;
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.posts img { flex: none; width: 92px; height: 92px; border-radius: 16px; }
+.posts b { display: block; margin-bottom: 4px; color: var(--text); font: 600 20px/1.22 var(--serif); }
+.posts a:hover b { color: var(--brand-text); }
+.posts.big img { width: 124px; height: 124px; }
+
+/* Karşılaştırma tablosu: telefonda her satır bir kart olur, sütun adı data-b'den gelir */
+@media (max-width: 700px) {
+  .posts.big img { width: 92px; height: 92px; }
+  .stack, .stack tbody, .stack tr, .stack th, .stack td { display: block; }
+  .stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .stack tr { padding: 16px 0; border-top: 1px solid var(--line); }
+  .stack th, .stack td { padding: 0; border: 0; }
+  .stack td { margin-top: 6px; }
+  .stack td::before { content: attr(data-b) ": "; color: var(--muted); }
+  .stack tbody th { font-size: 18px; }
+}
